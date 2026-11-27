@@ -1,0 +1,91 @@
+1
+00:00:03,203 --> 00:00:06,516
+A star fort is only as strong as its weakest
+
+2
+00:00:06,516 --> 00:00:10,733
+bastion — an average wall height never stopped a breach.
+
+3
+00:00:11,661 --> 00:00:15,136
+Security posture scores have the same trap: a 64
+
+4
+00:00:15,136 --> 00:00:19,191
+percent average hides a domain sitting under 50 percent.
+
+5
+00:00:19,996 --> 00:00:23,471
+Here is the Star Fort bastion plan. Six points
+
+6
+00:00:23,471 --> 00:00:27,626
+represent six control domains, built from stone blocks.
+
+7
+00:00:28,429 --> 00:00:31,645
+Each stone block shows achieved points; missing
+
+8
+00:00:31,645 --> 00:00:34,519
+points glow red in proportion to exposure.
+
+9
+00:00:35,332 --> 00:00:38,750
+Controls in the active sprint carry timber scaffolding, and
+
+10
+00:00:38,750 --> 00:00:42,052
+the moat gauge tracks the weakest bastion against target.
+
+11
+00:00:42,861 --> 00:00:48,451
+Switching the lens to Sprint isolates the scaffolded masonry currently being reinforced.
+
+12
+00:00:49,265 --> 00:00:52,036
+Clicking the Today alert focuses Supply Chain,
+
+13
+00:00:52,036 --> 00:00:54,325
+which sits below the 50 percent floor.
+
+14
+00:00:55,138 --> 00:01:01,608
+View-As switches cleanly between Security lead, Control owner, and read-only Auditor.
+
+15
+00:01:02,412 --> 00:01:08,092
+In Muster, the sprint planner ranks controls by exposure-weighted risk points per hour.
+
+16
+00:01:08,897 --> 00:01:11,510
+Every domain under 50 percent is guaranteed a
+
+17
+00:01:11,510 --> 00:01:14,587
+control in the plan while respecting sprint capacity.
+
+18
+00:01:15,397 --> 00:01:18,538
+In Mortar, closing a control requires verifiable
+
+19
+00:01:18,538 --> 00:01:21,417
+evidence before its stone block turns solid.
+
+20
+00:01:22,227 --> 00:01:25,615
+Moat gauge imports daily score snapshots and flags
+
+21
+00:01:25,615 --> 00:01:28,597
+any day-on-day drop greater than two points.
+
+22
+00:01:29,401 --> 00:01:34,871
+Postern manages time-boxed exceptions, capped at 5 percent of a domain denominator.
+
+23
+00:01:35,685 --> 00:01:42,845
+Star Fort turns a 300-item security backlog into disciplined, evidence-backed posture sprints.
